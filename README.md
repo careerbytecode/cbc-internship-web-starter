@@ -1,2 +1,16 @@
-# cbc-internship-web-starter
-CareerByteCode Full-stack Web Internship starter (template)
+# Full-stack Web Internship starter (CareerByteCode)
+
+Click **Use this template** to make your own copy. Then do one folder a day: day-01 to day-15, and project/ in week 3.
+Paste each folder link in your ByteClass classroom (Internship section). The answer and the working script open there right after you send.
+
+## Setup
+```
+pip install -r requirements.txt
+```
+Run every script from this folder, for example `python day-01/...`.
+
+## Data in this repo
+- `data/products.json`
+- `data/courses.json`
+
+CareerByteCode Team
