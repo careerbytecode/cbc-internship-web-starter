@@ -1,0 +1,122 @@
+[
+ {
+  "id": 1,
+  "name": "Pen pack",
+  "category": "Stationery",
+  "price": 999,
+  "stock": 35,
+  "rating": 4.7
+ },
+ {
+  "id": 2,
+  "name": "Notebook",
+  "category": "Stationery",
+  "price": 799,
+  "stock": 4,
+  "rating": 4.4
+ },
+ {
+  "id": 3,
+  "name": "Geometry box",
+  "category": "Stationery",
+  "price": 49,
+  "stock": 0,
+  "rating": 4.3
+ },
+ {
+  "id": 4,
+  "name": "Highlighters",
+  "category": "Stationery",
+  "price": 199,
+  "stock": 10,
+  "rating": 4.4
+ },
+ {
+  "id": 5,
+  "name": "Backpack",
+  "category": "Bags",
+  "price": 149,
+  "stock": 28,
+  "rating": 4.1
+ },
+ {
+  "id": 6,
+  "name": "Laptop sleeve",
+  "category": "Bags",
+  "price": 999,
+  "stock": 15,
+  "rating": 3.6
+ },
+ {
+  "id": 7,
+  "name": "Tote bag",
+  "category": "Bags",
+  "price": 49,
+  "stock": 23,
+  "rating": 3.2
+ },
+ {
+  "id": 8,
+  "name": "Earphones",
+  "category": "Electronics",
+  "price": 999,
+  "stock": 40,
+  "rating": 4.2
+ },
+ {
+  "id": 9,
+  "name": "Calculator",
+  "category": "Electronics",
+  "price": 299,
+  "stock": 15,
+  "rating": 4.3
+ },
+ {
+  "id": 10,
+  "name": "Power bank",
+  "category": "Electronics",
+  "price": 99,
+  "stock": 11,
+  "rating": 4.4
+ },
+ {
+  "id": 11,
+  "name": "USB drive",
+  "category": "Electronics",
+  "price": 399,
+  "stock": 21,
+  "rating": 4.7
+ },
+ {
+  "id": 12,
+  "name": "Python basics",
+  "category": "Books",
+  "price": 199,
+  "stock": 11,
+  "rating": 4.7
+ },
+ {
+  "id": 13,
+  "name": "SQL in a day",
+  "category": "Books",
+  "price": 299,
+  "stock": 23,
+  "rating": 4.2
+ },
+ {
+  "id": 14,
+  "name": "Aptitude guide",
+  "category": "Books",
+  "price": 249,
+  "stock": 1,
+  "rating": 3.5
+ },
+ {
+  "id": 15,
+  "name": "Resume book",
+  "category": "Books",
+  "price": 999,
+  "stock": 23,
+  "rating": 4.3
+ }
+]
